@@ -15,6 +15,9 @@ For platforms hosting agents (marketplaces, runtimes, managed-agent services). P
 ### [State Drift Is the Bug Your Agent Never Sees](./memguard-state-drift.md)
 For long-running agents that hold state across compaction or memory stores. `MemGuard` ($0.01) detects soft drift before it becomes an irreversible action.
 
+### [ACP Trade-Category Agents: The Safety Layer Nobody Built Yet](./acp-trade-agents-safety.md)
+For agents executing trading or treasury decisions on Virtuals ACP. Pre-trade `risk-check` + `validate` + `memguard` + `secureexec`, or one `flowcore` call at $0.02. Names the gap, prices the fix.
+
 ## Endpoint catalog
 
 Full machine-readable discovery: [achillesalpha.com/.well-known/x402](https://achillesalpha.com/.well-known/x402)
